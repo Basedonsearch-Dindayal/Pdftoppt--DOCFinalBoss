@@ -1,0 +1,15 @@
+color palette: 
+Palette: Sleek and Minimalist Dark Mode
+For users who prefer a lower-light interface, a well-executed dark mode is essential.
+
+Primary (Text): #E5E7EB (Gray 200) - A light gray for body text that is easy on the eyes.
+
+Secondary (UI Elements): #1F2937 (Gray 800) - A slightly lighter dark shade for sidebars and other UI components.
+
+Background: #111827 (Gray 900) - A deep, dark background.
+
+Accent 1 (Primary Actions): #60A5FA (Blue 400) blue here! - A brighter blue that stands out against the dark background.
+
+Accent 2 (Success): #4ADE80 (Green 400) - A vibrant green for positive feedback.
+
+Accent 3 (Attention): #FBBF24 (Amber 400) - A warm yellow/orange for highlights and warnings.
